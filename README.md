@@ -1,4 +1,56 @@
-# Multifaced-Authentication-And-Detection-Framework
-ABSTRACT
+# Copy-Move Image Forgery Detection — Survey and Comparative Study
 
-The importance of ensuring the authenticity and reliability of digital images has grown significantly, primarily due to the ease of modifying such images with the progress of digital image editing tools. Consequently, there is a growing emphasis on the development of techniques for detecting image manipulation. One particular area of focus in digital image authentication is copy-move forgery detection. This project presents a survey and a comparative study on copy-move forgery detection techniques in face, databases, and evaluation metrics. The study aims to provide insights into the effectiveness of different methods in detecting copy-move forgeries. The Project discusses prominent detection techniques, including block-based, keypoint-based, transform domain, hybrid methods, deep learning, and CNN approaches. The findings highlight the strengths, weaknesses, and key similarities and differences among the approaches. This study contributes to the understanding of the state-of-the-art in copy-move forgery detection and provides guidance for future research in this field.
+## Abstract
+
+This project presents a survey and comparative study of techniques used to detect copy-move forgery in digital images. Copy-move forgery occurs when a region of an image is copied and pasted elsewhere within the same image, potentially to conceal, duplicate, or alter visual information.
+
+The study reviews major families of detection approaches and discusses their strengths, limitations, and suitability for image-authentication tasks.
+
+## Topics covered
+
+- **Block-based methods:** Divide an image into blocks and compare image regions to identify duplicated content.
+- **Keypoint-based methods:** Detect and match distinctive local image features.
+- **Transform-domain methods:** Use transformed image representations to identify similarities.
+- **Hybrid methods:** Combine multiple detection strategies.
+- **Deep-learning methods:** Learn useful representations from image data.
+- **CNN-based approaches:** Use convolutional neural networks for feature learning and forgery-related classification or localization.
+
+## Study objectives
+
+1. Understand the copy-move image forgery problem.
+2. Review commonly used detection techniques.
+3. Compare the approaches conceptually.
+4. Identify strengths, weaknesses, and research challenges.
+5. Highlight possible directions for future work.
+
+## Comparison dimensions
+
+A complete experimental comparison can consider:
+
+| Dimension | What to examine |
+|---|---|
+| Detection approach | Block, keypoint, transform, hybrid, or learning-based |
+| Accuracy | Correct detection performance on a defined dataset |
+| Robustness | Performance under rotation, scaling, compression, or noise |
+| Localization | Ability to identify the manipulated image region |
+| Computational cost | Time and resources required |
+| Dataset and metrics | Dataset, train/test protocol, and evaluation measures |
+
+> **Research note:** The repository abstract describes a survey and comparative study. It does not provide numerical results, named datasets, or measured performance values. Those should be added only when supported by the project report or experiments.
+
+## Conclusion
+
+Copy-move forgery detection includes several approaches, each with different trade-offs in feature extraction, robustness, localization, and computational cost. Comparing these methods helps explain the current research landscape and identify areas for further investigation.
+
+## Author
+
+**Aruthra V. S**  
+MCA Student
+
+## Suggested additions
+
+- Add the full project report or presentation.
+- Include a comparison table with cited research papers.
+- Mention the datasets and evaluation metrics actually reviewed.
+- Add diagrams showing the workflow of each method.
+- Include experimental results only if experiments were performed.
